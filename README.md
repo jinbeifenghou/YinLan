@@ -1,12 +1,18 @@
-<img src="Assets/YinLan.png" alt="隐栏" width="112">
+<img src="Assets/YinLan.png" alt="隐栏" width="104">
 
 # 隐栏 · YinLan
 
-按住 ⌘ 拖动菜单栏图标，箭头右侧常驻，左侧一键收起。支持刘海屏和普通屏幕，按 ⌥⌘B 切换。
+隐栏把 Mac 菜单栏分成常驻区和可折叠区。按住 ⌘ 把常用的图标拖到箭头右侧，其他图标放在左侧。单击箭头或按 ⌥⌘B，就能展开或收起左侧图标。
 
-从源码安装请先运行 `./build.sh`，再将生成的「隐栏.app」拖到「应用程序」。
+支持刘海屏和普通屏幕。图标被遮挡时，可为「快捷访问」开启辅助功能权限，从列表打开相应菜单。
 
-适用于 macOS 13 及以上，支持 Apple 芯片与 Intel。双击「隐栏.app」启动。长期使用可将应用移至「应用程序」后再设置登录启动和辅助功能权限。
+**[下载隐栏最新版 DMG](https://github.com/jinbeifenghou/YinLan/raw/refs/heads/downloads/YinLan.dmg)**　·　[SHA-256 校验文件](https://github.com/jinbeifenghou/YinLan/blob/downloads/SHA256SUMS.txt)
+
+macOS 13 或更高版本 · Apple 芯片与 Intel
+
+打开 DMG，将「隐栏.app」拖到「应用程序」文件夹，再从那里启动。安装包采用本地临时签名，未经 Apple 公证，macOS 可能阻止首次打开。
+
+从源码构建可在仓库根目录运行 `./build.sh`。
 
 ## 整理图标
 
